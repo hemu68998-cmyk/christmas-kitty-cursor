@@ -1,0 +1,49 @@
+🎄 圣诞Kitty鼠标指针 · Mac 安装说明 🎄
+
+宝宝你好～跟着下面一步步来，大概 3 分钟就能换好啦！
+（请用 Mac 电脑打开这份说明，点链接就能直接下载）
+
+━━━━━━━━━━━━━━━━
+✅ 第 0 步：先确认系统版本
+━━━━━━━━━━━━━━━━
+点屏幕左上角的苹果图标 → 关于本机
+版本号是 13（Ventura）或更高就可以用～
+如果是 12 或更低，暂时用不了，可以先联系我哦
+
+━━━━━━━━━━━━━━━━
+✅ 第 1 步：下载并安装 MaCursor
+━━━━━━━━━━━━━━━━
+MaCursor 是一个免费的换指针软件，安装好才能启用自定义指针哦～
+
+👉 官方最新版下载：
+https://github.com/writronic/MaCursor/releases/latest/download/MaCursor.dmg
+
+链接打不开的话，进官方页面手动下载：
+https://github.com/writronic/MaCursor/releases
+
+1. 双击「MaCursor.dmg」，把图标拖到「Applications / 应用程序」
+2. 打开「访达」→「应用程序」→ 双击打开 MaCursor
+3. 若提示「无法打开 / 无法验证开发者」，右键 MaCursor → 选「打开」→ 再点「打开」（或在 系统设置 → 隐私与安全性 点「仍要打开」）
+
+━━━━━━━━━━━━━━━━
+✅ 第 2 步：装好 Helper Tool（防重启失效）
+━━━━━━━━━━━━━━━━
+第一次打开 MaCursor 欢迎页：
+1. 点「Install」安装 Helper Tool（按提示输入开机密码）
+2. 后面看到「Grant Permission」按提示开启权限即可
+
+━━━━━━━━━━━━━━━━
+✅ 第 3 步：导入并应用
+━━━━━━━━━━━━━━━━
+1. 双击压缩包里的「圣诞Kitty鼠标指针.cursor」导入 MaCursor
+   （双击没反应的话：菜单栏 File → Import Theme… 选中该文件）
+2. 选中「圣诞Kitty鼠标指针」→ 点「Apply」即可生效 🎉
+
+━━━━━━━━━━━━━━━━
+💗 常见问题
+━━━━━━━━━━━━━━━━
+• 觉得大小不合适？MaCursor 里拖动 Cursor Scale 滑块实时调整
+• 想恢复默认箭头？打开 MaCursor 点「Restore」一键恢复
+• 重启后变回默认？检查是否已安装 Helper Tool，然后重新点一次 Apply
+
+有任何问题随时截图发我，一定帮你搞定！
